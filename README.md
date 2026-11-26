@@ -13,7 +13,7 @@ Profissional de **Infraestrutura de Redes e Segurança**, atuando com implantaç
 ---
 
 ### 📌 Projetos em Destaque
-* **[Cisco Campus HA & ASA Firewall]([https://github.com/LucasXmq/cisco-campus-ha-asa-firewall](https://github.com/LucasXmq/cisco-campus-ha-asa-firewall.git)):** Topologia corporativa redundante com Core L3 em HSRP/LACP, DHCP Relay e failover automático no firewall Cisco ASA.
+* **[Cisco Campus HA & ASA Firewall](https://github.com/LucasXmq/cisco-campus-ha-asa-firewall.git):** Topologia corporativa redundante com Core L3 em HSRP/LACP, DHCP Relay e failover automático no firewall Cisco ASA.
 
 ---
 
