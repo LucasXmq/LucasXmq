@@ -1,16 +1,22 @@
-## Hi there 👋
+### Olá, eu sou o Lucas Medeiros 👋
 
-<!--
-**LucasXmq/LucasXmq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de **Infraestrutura de Redes e Segurança**, atuando com implantação e sustentação de ambientes corporativos, cabeamento estruturado, switches gerenciáveis e sistemas de CFTV IP, com foco em **Análise de Redes N2** e **Defesa Cibernética**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack & Tecnologias
+* **Routing & Switching:** VLANs, Trunking, EtherChannel (LACP), HSRP, Roteamento Estático/Dinâmico, STP.
+* **Segurança & Perímetro:** Cisco ASA Firewall, NAT/PAT, ACLs, VPN, Hardening de Camada 2.
+* **Equipamentos & Ecossistemas:** Cisco Catalyst, Aruba PoE, UniFi (UDR), Intelbras/Ubiquiti CFTV IP.
+* **Diagnóstico & Simulação:** Cisco Packet Tracer, Wireshark, ICMP/Traceroute, análise de logs e tabelas ARP/MAC.
+
+---
+
+### 📌 Projetos em Destaque
+* **[Cisco Campus HA & ASA Firewall](https://github.com/LucasXmq/cisco-campus-ha-asa-firewall):** Topologia corporativa redundante com Core L3 em HSRP/LACP, DHCP Relay e failover automático no firewall Cisco ASA.
+
+---
+
+### 📫 Contato
+* **LinkedIn:** [linkedin.com/in/lucasxqm](https://linkedin.com)
+* **E-mail:** lucassqm9@gmail.com
